@@ -267,6 +267,12 @@
   textarea{resize:vertical;min-height:120px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:1.05rem}
   .form-note{font-size:.66rem;letter-spacing:.03em;color:var(--faint)}
+  .consent{display:flex;flex-direction:column;gap:.7rem}
+  .consent label.cb{display:flex;gap:.65rem;align-items:flex-start;text-transform:none;letter-spacing:normal;font-weight:400;font-size:.82rem;line-height:1.5;color:var(--ink-soft);cursor:pointer}
+  .consent label.cb input{width:16px;height:16px;padding:0;flex:none;margin-top:.22rem;accent-color:var(--brass)}
+  .consent-note{font-size:.72rem;line-height:1.5;color:var(--faint);margin:0}
+  .consent-links{font-size:.75rem;margin:0}
+  .consent-links a{color:var(--brass);font-weight:600;text-decoration:underline}
   #sent{display:none;background:var(--stone);border:1px solid var(--brass-bright);padding:1.1rem;font-size:.85rem}
   .cinfo{display:flex;flex-direction:column;gap:1.7rem}
   .cinfo .l{font-weight:700;font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--brass);margin-bottom:.35rem}
@@ -648,6 +654,12 @@
               <select id="type" name="type"><option>Kitchen remodel</option><option>Bathroom / suite</option><option>Addition / second story</option><option>Whole-home remodel</option><option>Outdoor living</option><option>Custom cabinetry / storage</option><option>Not sure yet</option></select>
             </div>
             <div class="field"><label for="msg">About the project</label><textarea id="msg" name="msg" placeholder="What are you hoping to change, and roughly when?"></textarea></div>
+            <div class="consent">
+              <label class="cb"><input type="checkbox" name="sms_project_opt_in" value="yes"> <span>Yes, I agree to receive text messages from Elevations Design Build regarding my project, inquiries and consultation scheduling.</span></label>
+              <label class="cb"><input type="checkbox" name="sms_marketing_opt_in" value="yes"> <span>Yes, I agree to receive marketing text messages from Elevations Design Build, including promotions, offers and follow-ups.</span></label>
+              <p class="consent-note">Consent is voluntary and not required to submit this form or to purchase any service. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.</p>
+              <p class="consent-links"><a href="/privacy" target="_blank">Privacy Policy</a> &middot; <a href="/terms" target="_blank">Terms &amp; Conditions</a></p>
+            </div>
             <button type="submit" class="btn btn-solid btn-lg">Send inquiry</button>
             <p class="form-note">We'll get back to you within one business day.</p>
             <div id="sent" role="status">Thanks &mdash; your message is in. We'll be in touch within one business day.</div>
@@ -682,7 +694,7 @@
   </div>
   <div class="wrap legal">
     <span>&copy; <span id="yr"></span> Elevations Design Build. All rights reserved.</span>
-    <span>North County San Diego &middot; <a href="/privacy">Privacy Policy</a></span>
+    <span>North County San Diego &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms</a></span>
   </div>
 </footer>
 
