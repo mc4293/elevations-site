@@ -7,7 +7,7 @@
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1678095183929384&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel Code -->
 <title>Book Your Consultation | Elevations Design Build</title>
-<meta name="description" content="Pick a time for your complimentary design-build consultation with Elevations Design Build in Solana Beach.">
+<meta name="description" content="Watch how Elevations Design Build takes coastal San Diego homes from plans to finished, then pick a time for your complimentary consultation.">
 <meta name="robots" content="noindex, follow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,52 +16,90 @@
 <style>
   :root{--white:#fff;--stone:#f5f2ec;--ink:#1b1a17;--ink-soft:#54504a;--faint:#8f8a81;--line:#e4dfd6;--brass:#8a6a2f;--brass-bright:#b58a48;
     --f-head:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--f-sans:"Archivo","Helvetica Neue",Arial,sans-serif;
-    --maxw:1180px;--gutter:clamp(18px,5vw,56px);color-scheme:light}
+    --gutter:clamp(18px,5vw,56px);color-scheme:light}
   *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
   body{margin:0;background:var(--white);color:var(--ink);font-family:var(--f-sans);font-size:clamp(1rem,.96rem + .2vw,1.08rem);line-height:1.65;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  img{max-width:100%;display:block}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gutter)}
-  header{border-bottom:1px solid var(--line);background:var(--white)}
+  img,video{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding-inline:var(--gutter)}
+  .narrow{max-width:900px}
+  .eyebrow{font-weight:700;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+  h1,h2,h3{font-family:var(--f-head);font-weight:500;letter-spacing:-.02em;line-height:1.12;margin:0;text-wrap:balance}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.8rem;letter-spacing:.11em;text-transform:uppercase;padding:1.1em 2em;border:0;cursor:pointer;transition:background .2s}
+  .btn:hover{background:var(--brass)}
+  .pad{padding-block:clamp(2.8rem,6vw,5rem)}
+  .center{text-align:center}
+
+  header{border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1rem}
   header img{height:38px}
   .call{font-weight:600;font-size:.82rem;letter-spacing:.06em;text-decoration:none}
   .call span{color:var(--faint);font-weight:500;margin-right:.4rem}
-  .eyebrow{font-weight:700;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
-  .hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,4vw,4rem);padding-block:clamp(2.2rem,5vw,4rem)}
-  h1{font-family:var(--f-head);font-weight:500;font-size:clamp(2rem,1.5rem + 2.2vw,3.2rem);line-height:1.1;letter-spacing:-.02em;margin:.8rem 0 1rem}
-  .sub{color:var(--ink-soft);max-width:44ch;margin:0 0 2rem}
-  .steps{list-style:none;padding:0;margin:0 0 2rem;display:grid;gap:1.1rem}
-  .steps li{display:flex;gap:1rem;align-items:flex-start}
-  .steps .n{flex:none;width:2rem;height:2rem;border:1px solid var(--brass-bright);color:var(--brass);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.78rem}
-  .steps b{display:block;font-family:var(--f-head);font-weight:600;font-size:1.05rem}
-  .steps p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem;line-height:1.55}
-  .team{border-top:1px solid var(--line);padding-top:1.6rem;display:flex;gap:1rem;align-items:center}
-  .team img{width:84px;height:84px;object-fit:cover;border-radius:50%;object-position:center 40%}
-  .team p{margin:0;font-size:.9rem;color:var(--ink-soft)}
-  .team strong{color:var(--ink)}
-  .cal{background:var(--stone);padding:clamp(.6rem,1.5vw,1rem);border:1px solid var(--line)}
-  .calendly-inline-widget{min-width:300px;height:720px;background:var(--white)}
-  .cal .alt{font-size:.78rem;color:var(--faint);text-align:center;margin:.7rem 0 .2rem}
-  .cal .alt a{color:var(--brass);font-weight:600}
-  .proof{background:var(--stone);padding-block:clamp(2.5rem,5vw,4rem)}
-  .quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:1.6rem}
+
+  /* VSL hero */
+  .vsl{padding-block:clamp(2rem,4vw,3.2rem) clamp(2.4rem,5vw,4rem)}
+  .vsl h1{font-size:clamp(1.9rem,1.4rem + 2.4vw,3.3rem);margin:.8rem auto 1rem;max-width:22ch}
+  .vsl .sub{color:var(--ink-soft);max-width:52ch;margin:0 auto 2rem}
+  .player{position:relative;background:#000;aspect-ratio:16/9;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+  .player video{width:100%;height:100%;object-fit:cover}
+  .unmute{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.18);border:0;cursor:pointer;color:#fff;font:inherit}
+  .unmute span{display:inline-flex;align-items:center;gap:.7rem;background:rgba(27,26,23,.82);padding:.9rem 1.4rem;font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+  .unmute svg{width:20px;height:20px}
+  .under{margin-top:1.8rem}
+  .under .note{font-size:.8rem;color:var(--faint);margin-top:.8rem}
+
+  /* team */
+  .team{background:var(--stone)}
+  .team-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .team h2{font-size:clamp(1.7rem,1.3rem + 1.6vw,2.6rem);margin:.8rem 0 1rem}
+  .team p{color:var(--ink-soft)}
+  .reel{max-width:340px;margin-inline:auto;aspect-ratio:9/16;background:#000}
+  .reel video{width:100%;height:100%;object-fit:cover}
+  .points{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+  .points li{padding-left:1.6rem;position:relative}
+  .points li:before{content:"";position:absolute;left:0;top:.62em;width:.7rem;height:1px;background:var(--brass)}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin-top:2.2rem;text-align:left}
+  .step{border-top:1px solid var(--ink);padding-top:1.1rem}
+  .step .n{font-weight:700;font-size:.72rem;letter-spacing:.18em;color:var(--brass)}
+  .step h3{font-size:1.2rem;margin:.5rem 0 .4rem}
+  .step p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+  /* proof */
+  .proof{background:var(--stone)}
+  .quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:1.8rem;text-align:left}
   .quote{margin:0;background:var(--white);border:1px solid var(--line);padding:1.6rem}
   .stars{color:var(--brass-bright);letter-spacing:.2em;font-size:.85rem;margin-bottom:.8rem}
   blockquote{margin:0;font-family:var(--f-head);font-weight:500;font-size:1.1rem;line-height:1.45}
   .who{margin-top:1rem;font-weight:700;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase}
   .who span{display:block;color:var(--faint);font-weight:600;margin-top:.2rem}
-  .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;padding-block:clamp(2rem,4vw,3rem)}
+  .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-top:1.4rem}
   .photos img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* booking */
+  .book h2{font-size:clamp(1.8rem,1.4rem + 1.8vw,2.8rem);margin:.8rem auto .8rem;max-width:20ch}
+  .book .sub{color:var(--ink-soft);max-width:50ch;margin:0 auto 2rem}
+  .cal{background:var(--stone);padding:clamp(.5rem,1.5vw,1rem);border:1px solid var(--line);max-width:1000px;margin:0 auto}
+  .calendly-inline-widget{min-width:300px;height:720px;background:var(--white)}
+  .alt{font-size:.8rem;color:var(--faint);margin:.8rem 0 0}
+  .alt a{color:var(--brass);font-weight:600}
+
   footer{background:var(--ink);color:#b3ada3;font-size:.8rem;padding-block:1.6rem}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
   footer a{color:#e8e4dc;text-decoration:none}
+
+  .sticky{display:none}
   @media(max-width:880px){
-    .hero{grid-template-columns:1fr}
-    .quotes{grid-template-columns:1fr}
+    .team-grid,.steps,.quotes{grid-template-columns:1fr}
     .photos{grid-template-columns:1fr 1fr}
     .photos img:last-child{display:none}
     .call span{display:none}
+    .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:.7rem var(--gutter) calc(.7rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);transition:transform .25s}
+    .sticky .btn{display:block;text-align:center}
+    .sticky.hide{transform:translateY(110%)}
+    body{padding-bottom:72px}
   }
 </style>
 
@@ -73,28 +111,64 @@
 </header>
 
 <main>
-  <section class="wrap hero">
-    <div>
+  <!-- 1. VSL HERO
+       To swap in the filmed VSL later: change data-src and poster on the #vsl video below. -->
+  <section class="vsl center">
+    <div class="wrap narrow">
       <div class="eyebrow">Thanks &mdash; we have your details</div>
-      <h1>Pick a time to talk through your project.</h1>
-      <p class="sub">A complimentary 30-minute call with our team. No pressure and no sales pitch, just an honest conversation about what you want to change and what it will take.</p>
-      <ol class="steps">
-        <li><span class="n">1</span><div><b>Intro call</b><p>We learn about your home, your goals, your timeline and your budget, and tell you plainly whether we're the right fit.</p></div></li>
-        <li><span class="n">2</span><div><b>Walk-through at your home</b><p>If it makes sense, we visit in person to see the space and talk through ideas.</p></div></li>
-        <li><span class="n">3</span><div><b>Design and build, one team</b><p>Architecture, design, permits and construction under one contract and one point of contact.</p></div></li>
-      </ol>
-      <div class="team">
-        <img src="assets/team-cedros.jpg" alt="The Elevations Design Build team outside their Solana Beach studio">
-        <p><strong>Nick Brown &amp; John Hayes</strong><br>Partners &middot; Studio in the Cedros Design District, Solana Beach</p>
+      <h1>Watch how one team takes a coastal home from plans to finished.</h1>
+      <p class="sub">Before you pick a time to talk, see what a design-build remodel with Elevations actually looks like, start to finish.</p>
+      <div class="player">
+        <video id="vsl" autoplay muted playsinline preload="metadata"
+          data-src="assets/video/saxony-transformation.mp4"
+          poster="assets/video/saxony-poster.jpg"></video>
+        <button class="unmute" id="unmute" aria-label="Play with sound">
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Tap to watch with sound</span>
+        </button>
       </div>
-    </div>
-    <div class="cal" id="schedule">
-      <div class="calendly-inline-widget" data-url="https://calendly.com/john-elevationsdesignbuild/30min?hide_gdpr_banner=1&amp;background_color=ffffff&amp;text_color=1b1a17&amp;primary_color=8a6a2f"></div>
-      <p class="alt">Scheduler not loading? <a href="https://calendly.com/john-elevationsdesignbuild/30min" target="_blank" rel="noopener">Open it in a new tab</a> or call <a href="tel:+17604074753">(760) 407&#8209;4753</a>.</p>
+      <div class="under">
+        <a class="btn" href="#schedule">Pick a time for your consultation</a>
+        <p class="note">Complimentary &middot; 30 minutes &middot; No sales pitch</p>
+      </div>
     </div>
   </section>
 
-  <section class="proof">
+  <!-- 2. MEET THE TEAM -->
+  <section class="team pad">
+    <div class="wrap team-grid">
+      <div>
+        <div class="eyebrow">Who you'll be talking to</div>
+        <h2>Two partners. One team. One point of contact.</h2>
+        <p>Nick Brown and John Hayes run Elevations out of a studio in the Cedros Design District in Solana Beach. They design and build kitchens, primary suites, whole-home remodels and additions from La Jolla to Carlsbad.</p>
+        <ul class="points">
+          <li>Architecture, interior design, permits and construction under one contract.</li>
+          <li>No handoff between architect and builder, so the plan that gets approved is the plan that gets built.</li>
+          <li>You won't be the one chasing drawings, permits or subcontractors.</li>
+        </ul>
+      </div>
+      <div class="reel">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="assets/video/design-district-poster.jpg">
+          <source src="assets/video/design-district.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. WHAT HAPPENS NEXT -->
+  <section class="pad center">
+    <div class="wrap">
+      <div class="eyebrow">What happens next</div>
+      <h2 style="font-size:clamp(1.7rem,1.3rem + 1.6vw,2.6rem);margin-top:.8rem">A simple, honest first step.</h2>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Intro call</h3><p>30 minutes on your home, goals, timeline and budget. We'll tell you plainly whether we're the right fit.</p></div>
+        <div class="step"><div class="n">02</div><h3>Walk-through</h3><p>If it makes sense, we visit your home to see the space and talk through ideas in person.</p></div>
+        <div class="step"><div class="n">03</div><h3>Design, then build</h3><p>One team carries your project from first sketch to final walkthrough.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROOF -->
+  <section class="proof pad center">
     <div class="wrap">
       <div class="eyebrow">Five stars on Google</div>
       <div class="quotes">
@@ -102,15 +176,29 @@
         <figure class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>They made the entire process feel approachable and comfortable.</blockquote><figcaption class="who">Renee Parrish<span>Bathroom remodel + patio</span></figcaption></figure>
         <figure class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>An amazing job on our full&#8209;home remodel.</blockquote><figcaption class="who">Mike McLeish<span>Second&#8209;story + full&#8209;home remodel</span></figcaption></figure>
       </div>
+      <div class="photos">
+        <img src="assets/lacosta-kitchen.jpg" alt="Bright custom kitchen with marble island" loading="lazy">
+        <img src="assets/lacosta-bath-marble.jpg" alt="Marble primary bath" loading="lazy">
+        <img src="assets/exterior.jpg" alt="Coastal home exterior" loading="lazy">
+      </div>
     </div>
   </section>
 
-  <section class="wrap photos">
-    <img src="assets/lacosta-kitchen.jpg" alt="Bright custom kitchen with marble island" loading="lazy">
-    <img src="assets/lacosta-bath-marble.jpg" alt="Marble primary bath" loading="lazy">
-    <img src="assets/exterior.jpg" alt="Coastal home exterior" loading="lazy">
+  <!-- 5. BOOK -->
+  <section class="book pad center" id="schedule" style="scroll-margin-top:12px">
+    <div class="wrap">
+      <div class="eyebrow">Book your consultation</div>
+      <h2>Pick a time that works for you.</h2>
+      <p class="sub">Choose a slot below. You'll get a confirmation right away, and we'll come prepared with the answers you gave us.</p>
+      <div class="cal">
+        <div class="calendly-inline-widget" data-url="https://calendly.com/john-elevationsdesignbuild/30min?hide_gdpr_banner=1&amp;background_color=ffffff&amp;text_color=1b1a17&amp;primary_color=8a6a2f"></div>
+      </div>
+      <p class="alt">Scheduler not loading? <a href="https://calendly.com/john-elevationsdesignbuild/30min" target="_blank" rel="noopener">Open it in a new tab</a> or call <a href="tel:+17604074753">(760) 407&#8209;4753</a>.</p>
+    </div>
   </section>
 </main>
+
+<div class="sticky" id="sticky"><a class="btn" href="#schedule">Pick a time</a></div>
 
 <footer>
   <div class="wrap">
@@ -121,9 +209,28 @@
 
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script>
-  // Fire a Meta Pixel "Schedule" event when someone books in Calendly.
-  window.addEventListener('message', function(e){
-    if (e.origin !== 'https://calendly.com') return;
-    if (e.data && e.data.event === 'calendly.event_scheduled' && window.fbq) { fbq('track', 'Schedule'); }
-  });
+  (function(){
+    // VSL: muted autoplay preview; tap restarts from the beginning with sound.
+    var v=document.getElementById('vsl'),u=document.getElementById('unmute');
+    v.src=v.getAttribute('data-src');
+    v.loop=true;
+    u.addEventListener('click',function(){
+      v.loop=false;v.muted=false;v.currentTime=0;v.controls=true;v.play();
+      u.style.display='none';
+      if(window.fbq)fbq('trackCustom','VSLPlay');
+    });
+    v.addEventListener('ended',function(){
+      if(!v.loop){document.getElementById('schedule').scrollIntoView({behavior:'smooth'});}
+    });
+    // Hide the mobile sticky button once the calendar is on screen.
+    var s=document.getElementById('sticky'),cal=document.getElementById('schedule');
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(e){s.classList.toggle('hide',e[0].isIntersecting)},{threshold:.15}).observe(cal);
+    }
+    // Meta Pixel "Schedule" event when a Calendly booking is completed.
+    window.addEventListener('message',function(e){
+      if(e.origin!=='https://calendly.com')return;
+      if(e.data&&e.data.event==='calendly.event_scheduled'&&window.fbq){fbq('track','Schedule');}
+    });
+  })();
 </script>
