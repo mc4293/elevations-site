@@ -1,21 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://elevationsdesignbuild.com/</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/lacosta-kitchen.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/lacosta-bath-marble.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/k-oak-dining.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/bath-blue.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/pool.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/k-galley.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://elevationsdesignbuild.com/assets/team-cedros-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://elevationsdesignbuild.com/privacy</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://elevationsdesignbuild.com/terms</loc>
     <lastmod>2026-12-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>
